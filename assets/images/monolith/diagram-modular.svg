@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 295" width="700" height="295">
+<style>text { font-family: Inter, system-ui, sans-serif; }</style>
+<defs><marker id="a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L8 4L0 8z" fill="#9ca3af"/></marker><marker id="ao" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L8 4L0 8z" fill="#9ca3af"/></marker></defs>
+<rect x="1" y="1" width="698" height="293" rx="10" fill="#f8f9fa" stroke="#ced4da" stroke-width="2"/>
+<rect x="30" y="20" width="640" height="130" rx="10" fill="none" stroke="#6C47FF" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="350" y="42" font-size="12" font-weight="600" fill="#3b2699" text-anchor="middle" dominant-baseline="central">one codebase, one deploy</text>
+<rect x="55" y="65" width="125" height="60" rx="6" fill="#f0ecff" stroke="#6C47FF" stroke-width="1.5"/>
+<text x="117.5" y="87.0" font-size="12" font-weight="600" fill="#3b2699" text-anchor="middle" dominant-baseline="central">search</text>
+<text x="117.5" y="105.0" font-size="10" font-weight="400" fill="#6b7280" text-anchor="middle" dominant-baseline="central">public interface</text>
+<path d="M117,125 L117,203" stroke="#9ca3af" stroke-width="1.5" fill="none" marker-end="url(#a)"/>
+<rect x="55" y="205" width="125" height="45" rx="6" fill="#fff" stroke="#d1d5db" stroke-width="1.5"/>
+<text x="117.5" y="227.5" font-size="12" font-weight="600" fill="#374151" text-anchor="middle" dominant-baseline="central">search tables</text>
+<rect x="210" y="65" width="125" height="60" rx="6" fill="#f0ecff" stroke="#6C47FF" stroke-width="1.5"/>
+<text x="272.5" y="87.0" font-size="12" font-weight="600" fill="#3b2699" text-anchor="middle" dominant-baseline="central">chat</text>
+<text x="272.5" y="105.0" font-size="10" font-weight="400" fill="#6b7280" text-anchor="middle" dominant-baseline="central">public interface</text>
+<path d="M272,125 L272,203" stroke="#9ca3af" stroke-width="1.5" fill="none" marker-end="url(#a)"/>
+<rect x="210" y="205" width="125" height="45" rx="6" fill="#fff" stroke="#d1d5db" stroke-width="1.5"/>
+<text x="272.5" y="227.5" font-size="12" font-weight="600" fill="#374151" text-anchor="middle" dominant-baseline="central">chat tables</text>
+<rect x="365" y="65" width="125" height="60" rx="6" fill="#f0ecff" stroke="#6C47FF" stroke-width="1.5"/>
+<text x="427.5" y="87.0" font-size="12" font-weight="600" fill="#3b2699" text-anchor="middle" dominant-baseline="central">expenses</text>
+<text x="427.5" y="105.0" font-size="10" font-weight="400" fill="#6b7280" text-anchor="middle" dominant-baseline="central">public interface</text>
+<path d="M427,125 L427,203" stroke="#9ca3af" stroke-width="1.5" fill="none" marker-end="url(#a)"/>
+<rect x="365" y="205" width="125" height="45" rx="6" fill="#fff" stroke="#d1d5db" stroke-width="1.5"/>
+<text x="427.5" y="227.5" font-size="12" font-weight="600" fill="#374151" text-anchor="middle" dominant-baseline="central">expenses tables</text>
+<rect x="520" y="65" width="125" height="60" rx="6" fill="#f0ecff" stroke="#6C47FF" stroke-width="1.5"/>
+<text x="582.5" y="87.0" font-size="12" font-weight="600" fill="#3b2699" text-anchor="middle" dominant-baseline="central">billing</text>
+<text x="582.5" y="105.0" font-size="10" font-weight="400" fill="#6b7280" text-anchor="middle" dominant-baseline="central">public interface</text>
+<path d="M582,125 L582,203" stroke="#9ca3af" stroke-width="1.5" fill="none" marker-end="url(#a)"/>
+<rect x="520" y="205" width="125" height="45" rx="6" fill="#fff" stroke="#d1d5db" stroke-width="1.5"/>
+<text x="582.5" y="227.5" font-size="12" font-weight="600" fill="#374151" text-anchor="middle" dominant-baseline="central">billing tables</text>
+<text x="350" y="275" font-size="12" font-weight="400" fill="#6b7280" text-anchor="middle" dominant-baseline="central">one PostgreSQL database</text>
+</svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 310" width="700" height="310">
+<style>text { font-family: Inter, system-ui, sans-serif; }</style>
+<defs><marker id="a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L8 4L0 8z" fill="#9ca3af"/></marker><marker id="ao" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L8 4L0 8z" fill="#9ca3af"/></marker></defs>
+<rect x="1" y="1" width="698" height="308" rx="10" fill="#f8f9fa" stroke="#ced4da" stroke-width="2"/>
+<rect x="30" y="40" width="140" height="55" rx="6" fill="#fff" stroke="#d1d5db" stroke-width="1.5"/>
+<text x="100.0" y="59.5" font-size="12" font-weight="600" fill="#374151" text-anchor="middle" dominant-baseline="central">Ana</text>
+<text x="100.0" y="77.5" font-size="10" font-weight="400" fill="#6b7280" text-anchor="middle" dominant-baseline="central">sends over HTTP</text>
+<rect x="30" y="225" width="140" height="55" rx="6" fill="#fff" stroke="#d1d5db" stroke-width="1.5"/>
+<text x="100.0" y="244.5" font-size="12" font-weight="600" fill="#374151" text-anchor="middle" dominant-baseline="central">Ben</text>
+<text x="100.0" y="262.5" font-size="10" font-weight="400" fill="#6b7280" text-anchor="middle" dominant-baseline="central">open WebSocket</text>
+<rect x="250" y="40" width="170" height="55" rx="6" fill="#f0ecff" stroke="#6C47FF" stroke-width="1.5"/>
+<text x="335.0" y="59.5" font-size="12" font-weight="600" fill="#3b2699" text-anchor="middle" dominant-baseline="central">API instance 1</text>
+<text x="335.0" y="77.5" font-size="10" font-weight="400" fill="#6b7280" text-anchor="middle" dominant-baseline="central">saves the message</text>
+<rect x="250" y="225" width="170" height="55" rx="6" fill="#f0ecff" stroke="#6C47FF" stroke-width="1.5"/>
+<text x="335.0" y="244.5" font-size="12" font-weight="600" fill="#3b2699" text-anchor="middle" dominant-baseline="central">API instance 2</text>
+<text x="335.0" y="262.5" font-size="10" font-weight="400" fill="#6b7280" text-anchor="middle" dominant-baseline="central">holds Ben's socket</text>
+<rect x="520" y="40" width="150" height="55" rx="6" fill="#fff" stroke="#d1d5db" stroke-width="1.5"/>
+<text x="595.0" y="59.5" font-size="12" font-weight="600" fill="#374151" text-anchor="middle" dominant-baseline="central">PostgreSQL</text>
+<text x="595.0" y="77.5" font-size="10" font-weight="400" fill="#6b7280" text-anchor="middle" dominant-baseline="central">message row</text>
+<rect x="520" y="225" width="150" height="55" rx="6" fill="#fff" stroke="#d1d5db" stroke-width="1.5"/>
+<text x="595.0" y="244.5" font-size="12" font-weight="600" fill="#374151" text-anchor="middle" dominant-baseline="central">Redis</text>
+<text x="595.0" y="262.5" font-size="10" font-weight="400" fill="#6b7280" text-anchor="middle" dominant-baseline="central">pub/sub</text>
+<path d="M170,67 L248,67" stroke="#9ca3af" stroke-width="1.5" fill="none" marker-end="url(#a)"/>
+<text x="209" y="55" font-size="11" font-weight="400" fill="#6b7280" text-anchor="middle" dominant-baseline="central">1. POST</text>
+<path d="M420,67 L518,67" stroke="#9ca3af" stroke-width="1.5" fill="none" marker-end="url(#a)"/>
+<text x="470" y="55" font-size="11" font-weight="400" fill="#6b7280" text-anchor="middle" dominant-baseline="central">2. insert</text>
+<path d="M400,95 L540,223" stroke="#9ca3af" stroke-width="1.5" fill="none" marker-end="url(#a)"/>
+<text x="486" y="150" font-size="11" font-weight="400" fill="#6b7280" text-anchor="start" dominant-baseline="central">3. publish to user:ben</text>
+<path d="M520,252 L422,252" stroke="#9ca3af" stroke-width="1.5" fill="none" marker-end="url(#a)"/>
+<text x="470" y="240" font-size="11" font-weight="400" fill="#6b7280" text-anchor="middle" dominant-baseline="central">4. deliver</text>
+<path d="M250,252 L172,252" stroke="#9ca3af" stroke-width="1.5" fill="none" marker-end="url(#a)"/>
+<text x="211" y="240" font-size="11" font-weight="400" fill="#6b7280" text-anchor="middle" dominant-baseline="central">5. push</text>
+</svg>
